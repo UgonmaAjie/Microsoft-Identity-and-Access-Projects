@@ -33,28 +33,46 @@ The objective was to establish a secure identity environment while minimising th
 
 ### 2. Administrator Account Protection
 
-- Registered Microsoft Authenticator.
-- Reviewed available authentication methods.
-- Created two emergency access (Break-Glass) accounts.
-- Assigned the Global Administrator role to both emergency accounts.
+- Registered Microsoft Authenticator
+---
+![](https://github.com/UgonmaAjie/Microsoft-Identity-and-Access-Projects/blob/05db4a6426954c94e027aee55c53646a8ae72f5d/Tenant-Provisioning-and-Security-Hardening/Screenshot%20(159).png)
+---
+![](https://github.com/UgonmaAjie/Microsoft-Identity-and-Access-Projects/blob/7fcd9dfd9cd0c9bb58dd3d77a637e4d68ffcb58c/Tenant-Provisioning-and-Security-Hardening/Screenshot%20(161).png)
+---
+![](https://github.com/UgonmaAjie/Microsoft-Identity-and-Access-Projects/blob/7fcd9dfd9cd0c9bb58dd3d77a637e4d68ffcb58c/Tenant-Provisioning-and-Security-Hardening/Screenshot%20(162).png)
+---
+![](https://github.com/UgonmaAjie/Microsoft-Identity-and-Access-Projects/blob/7fcd9dfd9cd0c9bb58dd3d77a637e4d68ffcb58c/Tenant-Provisioning-and-Security-Hardening/Screenshot%20(164).png)
 
-Independent authentication and recovery testing remain pending.
+- Reviewed available authentication methods.
+
+- Created one emergency access (Break-Glass) account.
+![](https://github.com/UgonmaAjie/Microsoft-Identity-and-Access-Projects/blob/7fcd9dfd9cd0c9bb58dd3d77a637e4d68ffcb58c/Tenant-Provisioning-and-Security-Hardening/Screenshot%20(167).png)
+
+- Assigned the Global Administrator role to the emergency account
+![](https://github.com/UgonmaAjie/Microsoft-Identity-and-Access-Projects/blob/7fcd9dfd9cd0c9bb58dd3d77a637e4d68ffcb58c/Tenant-Provisioning-and-Security-Hardening/Screenshot%20(171).png)
 
 ### 3. Security Defaults
 
-I verified that Security Defaults was disabled while preparing custom Conditional Access policies.
+I verified that Security Defaults was disabled while preparing custom Conditional Access policies
+![](https://github.com/UgonmaAjie/Microsoft-Identity-and-Access-Projects/blob/7fcd9dfd9cd0c9bb58dd3d77a637e4d68ffcb58c/Tenant-Provisioning-and-Security-Hardening/Screenshot%20(177).png)
 
 ### 4. Conditional Access Policies
 
 | Policy | Purpose | Status |
 |---|---|---|
 | Require MFA for All Users | Strengthen user authentication | Off |
-
-Since this was a newly created tenant, I kept the policy disabled pending testing to prevent administrative lockout.
+![](https://github.com/UgonmaAjie/Microsoft-Identity-and-Access-Projects/blob/7fcd9dfd9cd0c9bb58dd3d77a637e4d68ffcb58c/Tenant-Provisioning-and-Security-Hardening/Screenshot%20(181).png)
+---
+![](https://github.com/UgonmaAjie/Microsoft-Identity-and-Access-Projects/blob/7fcd9dfd9cd0c9bb58dd3d77a637e4d68ffcb58c/Tenant-Provisioning-and-Security-Hardening/Screenshot%20(182).png)
+---
+![](https://github.com/UgonmaAjie/Microsoft-Identity-and-Access-Projects/blob/7fcd9dfd9cd0c9bb58dd3d77a637e4d68ffcb58c/Tenant-Provisioning-and-Security-Hardening/Screenshot%20(183).png)
+---
+Since this was a newly created tenant, I kept the policy disabled pending testing to prevent administrative lockout
+![](https://github.com/UgonmaAjie/Microsoft-Identity-and-Access-Projects/blob/7fcd9dfd9cd0c9bb58dd3d77a637e4d68ffcb58c/Tenant-Provisioning-and-Security-Hardening/Screenshot%20(185).png)
 
 ### 5. Self-Service Password Reset (SSPR)
 
-I reviewed the SSPR configuration but deferred implementation for standard users because employee security groups had not yet been created.
+I reviewed the SSPR configuration but deferred implementation for standard users because employee groups had not yet been created.
 
 Administrator accounts have a separate password reset policy that generally requires two authentication methods, subject to Microsoft's trial and tenant exceptions.
 
