@@ -106,6 +106,6 @@ To mitigate this risk, I created emergency access accounts, retained Security De
 
 ## Conclusion
 
-This project strengthened my practical understanding of Microsoft Entra ID administration and identity security.
+This project strengthened my practical understanding of Microsoft Entra ID administration and Identity Security.
 
 I learned that securing a cloud environment requires not only configuring security policies but also considering account recovery, licensing, policy testing and the potential impact of security changes before enforcement.
