@@ -44,6 +44,8 @@ The objective was to establish a secure identity environment while minimising th
 ![](https://github.com/UgonmaAjie/Microsoft-Identity-and-Access-Projects/blob/7fcd9dfd9cd0c9bb58dd3d77a637e4d68ffcb58c/Tenant-Provisioning-and-Security-Hardening/Screenshot%20(164).png)
 
 - Reviewed available authentication methods.
+![](https://github.com/UgonmaAjie/Microsoft-Identity-and-Access-Projects/blob/bb1aeec41bc4809012eb09c735a07f6d50e2ba9d/Tenant-Provisioning-and-Security-Hardening/Screenshot%20(174).png)
+---
 
 - Created one emergency access (Break-Glass) account.
 ![](https://github.com/UgonmaAjie/Microsoft-Identity-and-Access-Projects/blob/7fcd9dfd9cd0c9bb58dd3d77a637e4d68ffcb58c/Tenant-Provisioning-and-Security-Hardening/Screenshot%20(167).png)
