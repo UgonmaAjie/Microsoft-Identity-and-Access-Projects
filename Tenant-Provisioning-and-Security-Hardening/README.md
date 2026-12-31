@@ -23,6 +23,13 @@ The objective was to establish a secure identity environment while minimising th
 - Created an independent Microsoft 365 tenant.
 - Activated an Entra ID P2 trial with 25 licences.
 - Assigned a P2 licence to my administrator account.
+---
+![](https://github.com/UgonmaAjie/Microsoft-Identity-and-Access-Projects/blob/05db4a6426954c94e027aee55c53646a8ae72f5d/Tenant-Provisioning-and-Security-Hardening/Screenshot%20(156).png)
+---
+![](https://github.com/UgonmaAjie/Microsoft-Identity-and-Access-Projects/blob/05db4a6426954c94e027aee55c53646a8ae72f5d/Tenant-Provisioning-and-Security-Hardening/Screenshot%20(157).png)
+---
+![](https://github.com/UgonmaAjie/Microsoft-Identity-and-Access-Projects/blob/05db4a6426954c94e027aee55c53646a8ae72f5d/Tenant-Provisioning-and-Security-Hardening/Screenshot%20(158).png)
+---
 
 ### 2. Administrator Account Protection
 
