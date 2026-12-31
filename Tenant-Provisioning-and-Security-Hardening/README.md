@@ -1,0 +1,84 @@
+
+# Microsoft Entra ID Tenant Provisioning and Security Hardening
+
+## Project Overview
+
+This project demonstrates the provisioning and initial security configuration of a new Microsoft 365 tenant using Microsoft Entra ID P2.
+
+The objective was to establish a secure identity environment while minimising the risk of administrative lockout and unauthorised access.
+
+## Tools and Technologies
+
+- Microsoft 365 Admin Center
+- Microsoft Entra ID P2
+- Microsoft Authenticator
+- Conditional Access
+- Role-Based Access Control (RBAC)
+- Self-Service Password Reset (SSPR)
+
+## Implementation
+
+### 1. Tenant Creation and Licence Management
+
+- Created an independent Microsoft 365 tenant.
+- Activated an Entra ID P2 trial with 25 licences.
+- Assigned a P2 licence to my administrator account.
+
+### 2. Administrator Account Protection
+
+- Registered Microsoft Authenticator.
+- Reviewed available authentication methods.
+- Created two emergency access (Break-Glass) accounts.
+- Assigned the Global Administrator role to both emergency accounts.
+
+Independent authentication and recovery testing remain pending.
+
+### 3. Security Defaults
+
+I verified that Security Defaults was disabled while preparing custom Conditional Access policies.
+
+### 4. Conditional Access Policies
+
+| Policy | Purpose | Status |
+|---|---|---|
+| Require MFA for All Users | Strengthen user authentication | Off |
+
+Since this was a newly created tenant, I kept the policy disabled pending testing to prevent administrative lockout.
+
+### 5. Self-Service Password Reset (SSPR)
+
+I reviewed the SSPR configuration but deferred implementation for standard users because employee security groups had not yet been created.
+
+Administrator accounts have a separate password reset policy that generally requires two authentication methods, subject to Microsoft's trial and tenant exceptions.
+
+## Challenges Faced
+
+### Payment Verification
+
+During tenant registration, my bank cards were repeatedly rejected, and I encountered billing-address verification errors.
+
+I eventually accessed the Microsoft 365 Admin Center and successfully activated the Entra ID P2 trial through the Marketplace.
+
+### Risk of Administrative Lockout
+
+Configuring Conditional Access in a new tenant required caution. Incorrect policy enforcement could restrict administrative access.
+
+To mitigate this risk, I created emergency access accounts, retained Security Defaults and prepared the custom policies without enforcing them prematurely.
+
+## Skills Demonstrated
+
+- Microsoft 365 tenant administration
+- Licence management
+- Identity and access management
+- MFA registration
+- Privileged account management
+- Conditional Access policy design
+- Security risk assessment
+- Technical troubleshooting
+- Security change management
+
+## Conclusion
+
+This project strengthened my practical understanding of Microsoft Entra ID administration and identity security.
+
+I learned that securing a cloud environment requires not only configuring security policies but also considering account recovery, licensing, policy testing and the potential impact of security changes before enforcement.
